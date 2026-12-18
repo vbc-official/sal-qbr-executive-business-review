@@ -1,0 +1,17 @@
+{
+  "name": "sal-qbr-executive-business-review",
+  "displayName": "Running Executive Quarterly Business Reviews (QBRs) That Prove Value (Tổ chức họp đánh giá kinh doanh hàng quý (QBR) chứng minh giá trị thực)",
+  "version": "1.0.0",
+  "author": {
+    "name": "Vietnam Enterprise Community Development Co., Ltd. (VBC)",
+    "url": "https://github.com/vbc-official"
+  },
+  "repository": "https://github.com/vbc-official/sal-qbr-executive-business-review",
+  "homepage": "https://github.com/vbc-official",
+  "description": "Running Executive Quarterly Business Reviews (QBRs) That Prove Value | Tổ chức họp đánh giá kinh doanh hàng quý (QBR) chứng minh giá trị thực - Chuẩn bị và điều phối các buổi QBR cấp",
+  "logo": "assets/icon.svg",
+  "suggestedPrompts": [
+    "Apply sal-qbr-executive-business-review (Tổ chức họp đánh giá kinh doanh hàng quý (QBR) chứng minh giá trị thực) to my current task",
+    "Validate inputs and checklist for sal-qbr-executive-business-review"
+  ]
+}
